@@ -74,8 +74,11 @@
         }
         .display{
             display: flex;
+            flex-wrap: wrap;
             justify-content: flex-end;
-            border: none;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.363);
            
             
         }
@@ -83,11 +86,11 @@
             text-align: right;
             font-size: 25px;
             color: #fff;
-            height: 60px;
+            height: 20px;
             outline: none;
-            border: 1px solid rgba(255, 255, 255, 0.363);
-            margin: 20px;
-            padding: 20px;
+            border: none;
+            margin: none;
+            padding: 10px 20px 5px 0px;
             width: 100%;
             background-color: transparent;
         }
@@ -120,35 +123,36 @@
       <form >
       <div class="display">
       <input type="text" name="display">
+      <input type="text" name="results">
       </div>
         <div class="key">
         <input type="button" value="AC" onclick="display.value = ''" class="operator">
         <input type="button" value="DE" onclick="display.value = display.value.toString(  ).slice(0,-1)"class="operator">
         <input type="button" value="." onclick="display.value += '.'" class="operator">
-        <input type="button" value="/" onclick="display.value += '/'" class="operator">
+        <input type="button" value="/" onclick="display.value += ' / '" class="operator">
       </div>
       <div class="key">
         <input type="button" value="7" onclick="display.value += '7'">
         <input type="button" value="8" onclick="display.value += '8'">
         <input type="button" value="9" onclick="display.value += '9'">
-        <input type="button" value="*" onclick="display.value += '*'" class="operator">
+        <input type="button" value="*" onclick="display.value += ' * '" class="operator">
       </div>
       <div class="key">
          <input type="button" value="4" onclick="display.value += '4'">
          <input type="button" value="5" onclick="display.value += '5'">
          <input type="button" value="6" onclick="display.value += '6'">
-         <input type="button" value="-" onclick="display.value += '-'" class="operator">
+         <input type="button" value="-" onclick="display.value += ' - '" class="operator">
       </div>
       <div class="key">
          <input type="button" value="1" onclick="display.value += '1'">
          <input type="button" value="2" onclick="display.value += '2'">
          <input type="button" value="3" onclick="display.value += '3'">
-         <input type="button" value="+" onclick="display.value += '+'" class="operator">
+         <input type="button" value="+" onclick="display.value += ' + '" class="operator">
       </div>
       <div class="key">
          <input type="button" value="00" onclick="display.value += '00'">
          <input type="button" value="0" onclick="display.value += '0'">
-         <input type="button" value="=" onclick="display.value = eval(display.value)" class="equals">
+         <input type="button" value="=" onclick="results.value = eval(display.value)" class="equals">
       </div>
       </form>
     </div>

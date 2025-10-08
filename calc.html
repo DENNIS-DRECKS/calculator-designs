@@ -9,6 +9,7 @@
         body{
             display: flex;
             gap: 20px;
+            
         }
 
         button{
@@ -23,10 +24,11 @@
         }
         .calc-box{
             width: 350px;
-            
+            height: 650px;
             background-color: black;
             padding: 40px;
             border-radius: 20px;
+            margin: 20px;
         }
         p{
             color: #fff;
@@ -101,7 +103,12 @@
         .key .operator{
             background-color: rgba(32, 200, 230, 0.74);
         }
-       
+       @media screen  and (max-width:768px) {
+        body{
+            flex-wrap: wrap;
+        }
+        
+       }
         
     </style>
 </head>
@@ -118,7 +125,7 @@
 
     <!--  Calculator 2 -->
     <div class="calc-box calculate">
-        <h2>Drecks Calculator</h2>
+        <h2>Improved Calculator</h2>
      
       <form >
       <div class="display">

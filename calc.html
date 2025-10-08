@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        /* General css */
+        body{
+            display: flex;
+            gap: 20px;
+        }
+
+        button{
+            width: 80px;
+            height: 40px;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 25px;
+
+
+
+        }
+        .calc-box{
+            width: 350px;
+            height: 500px;
+            background-color: black;
+            padding: 40px;
+            border-radius: 20px;
+        }
+        p{
+            color: #fff;
+            font-size: 21px;
+            text-align: center;
+            margin-top: 10px;
+        }
+        h3{
+            font-size: 40px;
+            color: white;
+            text-align: right;
+            margin-right: 50px;
+        }
+
+        /* calculator 1 css */
+        h2{
+            color: white;
+            font-size: 40px;
+            text-align: center;
+        }
+        .js-input1 , .js-input2{
+            width: 200px;
+            height: 50px;
+            margin: 20px;
+            font-size: 25px;
+            padding-left: 20px;
+        }
+        /* calculator 2 */
+        .key{
+            margin-left: 12px;
+        }
+         .key input{
+            width: 70px;
+            height: 70px;
+            border: 2px solid grey;
+            border-radius: 5px;
+            box-shadow: -8px -8px 10px #ffffff6e , 0px 0px 10px #ffffff73;
+            font-size: 18px;
+            font-weight: 500;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            color: #fff;
+            background-color: transparent;
+
+        }
+        .display{
+            display: flex;
+            justify-content: flex-end;
+            border: none;
+           
+            
+        }
+        .display input{
+            text-align: right;
+            font-size: 25px;
+            color: #fff;
+            height: 60px;
+            outline: none;
+            border: 1px solid rgba(255, 255, 255, 0.363);
+            margin: 20px;
+            padding: 20px;
+            width: 100%;
+            background-color: transparent;
+        }
+        .key .equals{
+            width: 150px;
+            background-color: orange;
+        }
+        .key .operator{
+            background-color: rgba(32, 200, 230, 0.74);
+        }
+       
+        
+    </style>
+</head>
+<body>
+    <!-- Calculator 1 -->
+    <!-- <div class="calc-box">
+        <h2>Simple <br> Calc Model</h2>
+        <input type="text" placeholder="value1" class="js-input1">
+        <input type="text" placeholder="value2" class="js-input2">
+        <button onclick="simplecalc()">Add</button>
+        <h2 id="js-output"></h2>
+
+    </div> -->
+
+    <!--  Calculator 2 -->
+    <div class="calc-box calculate">
+     
+      <form >
+      <div class="display">
+      <input type="text" name="display">
+      </div>
+        <div class="key">
+        <input type="button" value="AC" onclick="display.value = ''" class="operator">
+        <input type="button" value="DE" onclick="display.value = display.value.toString(  ).slice(0,-1)"class="operator">
+        <input type="button" value="." onclick="display.value += '.'" class="operator">
+        <input type="button" value="/" onclick="display.value += '/'" class="operator">
+      </div>
+      <div class="key">
+        <input type="button" value="7" onclick="display.value += '7'">
+        <input type="button" value="8" onclick="display.value += '8'">
+        <input type="button" value="9" onclick="display.value += '9'">
+        <input type="button" value="*" onclick="display.value += '*'" class="operator">
+      </div>
+      <div class="key">
+         <input type="button" value="4" onclick="display.value += '4'">
+         <input type="button" value="5" onclick="display.value += '5'">
+         <input type="button" value="6" onclick="display.value += '6'">
+         <input type="button" value="-" onclick="display.value += '-'" class="operator">
+      </div>
+      <div class="key">
+         <input type="button" value="1" onclick="display.value += '1'">
+         <input type="button" value="2" onclick="display.value += '2'">
+         <input type="button" value="3" onclick="display.value += '3'">
+         <input type="button" value="+" onclick="display.value += '+'" class="operator">
+      </div>
+      <div class="key">
+         <input type="button" value="00" onclick="display.value += '00'">
+         <input type="button" value="0" onclick="display.value += '0'">
+         <input type="button" value="=" onclick="display.value = eval(display.value)" class="equals">
+      </div>
+      </form>
+    </div>
+    
+
+
+   
+    
+
+
+    <script>
+        // Calculator 1 JS
+        function simplecalc(){
+            const value1 =document.querySelector('.js-input1')
+            let valueNumber1 = Number(value1.value)
+            const value2 = document.querySelector('.js-input2')
+            let valueNumber2 = Number(value2.value)
+
+            let finaloutput = valueNumber1 + valueNumber2
+
+            document.getElementById('js-output').innerHTML = finaloutput
+
+            value1.value = value2.value =""
+
+
+        }
+        
+
+
+    
+    
+    
+    
+        
+    </script>
+
+     
+</body>
+
+</html>
